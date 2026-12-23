@@ -1380,7 +1380,7 @@ pre code {
   vertical-align: middle;
 }
 .links-of-author a::before {
-  background: #616f94;
+  background: #e296fa;
   display: inline-block;
   margin-right: 3px;
   transform: translateY(-2px);
@@ -2886,6 +2886,9 @@ header.header {
   margin: 4px 0 32px;
   padding: 0;
 }
+.post-body .intro .intro-topics:has(+ .intro-topics) {
+  margin-bottom: 12px;
+}
 .post-body .intro li {
   background: var(--tint-1);
   border-radius: 14px;
@@ -3038,32 +3041,6 @@ header.header {
 .posts-collapse .post-content::before {
   background: var(--line);
 }
-.post-body .recent {
-  list-style: none;
-  margin: 8px 0 20px;
-  padding: 0;
-}
-.post-body .recent li {
-  align-items: baseline;
-  border-bottom: 1px dashed var(--line);
-  display: flex;
-  gap: 20px;
-  list-style: none;
-  margin: 0;
-  padding: 10px 0;
-  text-align: left;
-}
-.post-body .recent time {
-  color: var(--muted);
-  flex: none;
-  font-size: 0.85em;
-}
-.post-body .recent a {
-  border: 0;
-}
-.post-body .recent a:hover {
-  color: var(--accent);
-}
 .post-body .taxonomy {
   display: flex;
   display: flex;
@@ -3152,11 +3129,6 @@ header.header {
   grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
   margin: 20px 0 40px;
 }
-@media (min-width: 768px) {
-  .intro ~ .projects {
-    grid-template-columns: repeat(3, 1fr);
-  }
-}
 .project {
   background: var(--card);
   border: 1px solid var(--line);
@@ -3228,6 +3200,20 @@ header.header {
   .post-body .shelf {
     gap: 20px 14px;
     grid-template-columns: repeat(3, 1fr);
+  }
+  .post-body .intro .intro-topics {
+    gap: 8px;
+  }
+  .post-body .intro .intro-topics li {
+    font-size: 0.9em;
+    padding: 10px;
+  }
+  .post-body .intro .intro-topics a {
+    margin: -10px;
+    padding: 10px;
+  }
+  .post-body .intro .intro-topics span {
+    margin-right: 4px;
   }
   .post-body .intro .hello-title {
     font-size: 1.75em;
