@@ -1380,7 +1380,7 @@ pre code {
   vertical-align: middle;
 }
 .links-of-author a::before {
-  background: #0334ff;
+  background: #ff830f;
   display: inline-block;
   margin-right: 3px;
   transform: translateY(-2px);
@@ -3032,6 +3032,30 @@ header.header {
 }
 .post-body h2 {
   border: 0;
+}
+.post-body .photos {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: var(--cols, 1fr 1fr);
+  margin: 20px 0 32px;
+}
+.post-body .photos p {
+  display: contents;
+}
+.post-body .photos br {
+  display: none;
+}
+.post-body .photos a {
+  border: 0;
+  display: block;
+}
+.post-body .photos img {
+  border-radius: 10px;
+  display: block;
+  height: 100%;
+  margin: 0;
+  object-fit: cover;
+  width: 100%;
 }
 .posts-collapse .post-content .post-header:hover::before,
 .posts-collapse .post-content .collection-title::before,
