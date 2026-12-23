@@ -28,6 +28,7 @@ npm run photos -- <照片文件夹> <COS 路径>         # 上传照片，输出
 
 - 文件放在 `source/_posts/<分类>/`。网址由发布日期、目录名和文件名组成，**已发布的文章不要移动、改名或改日期**，否则旧链接会失效。
 - 旅行文章的网址用 `/travel/<日期>/<标题>/`，徒步用 `/hiking/<日期>/<标题>/`，在 front matter 里写 `permalink: travel/2026-11-03/港澳珠五日/`，同样发布后不要改。
+- 旅行和徒步文章还要在 front matter 里写 `place`（目的地）、`when`（出行日期）和 `cover`（5 张精选照片的图片说明，第一张最大），`/travel/` 和 `/hiking/` 的卡片由此生成；改了图片说明要同步改 `cover`，否则构建会报错。
 - 分类写在 front matter 里就会自动生成，不用提前创建：
 
   ```yaml
@@ -69,7 +70,7 @@ npm run photos -- <照片文件夹> <COS 路径>         # 上传照片，输出
 - 样式都在 `custom/`，通过 `_config.next.yml` 的 `custom_file_path` 接入：`styles.styl` 是样式，`head.njk` 加载字体。不要放进 `source/_data`，Hexo 会把模板当数据处理而报错。
 - 首页是 `source/index.md`，只放自我介绍。没有单独的“关于”页，`/about/` 跳转到首页。文章卡片列表在 `/posts/`。
 - 分类和标签合并在 `/categories/`，`/tags/` 只做跳转。
-- 分类页和书、影视、游戏页的列表都由 `scripts/pages.js` 替换页面里的占位注释生成，不要手写。
+- 分类页、旅行和徒步页、书、影视、游戏页的列表都由 `scripts/pages.js` 替换页面里的占位注释生成，不要手写。
 
 ## 图片（腾讯云 COS）
 

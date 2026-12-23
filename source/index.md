@@ -13,8 +13,8 @@ toc:
 <p>最近一年，我用 AI 做了不少自己会天天用的东西，都放在<a class="chip" href="/projects/">作品</a>里。</p>
 <p>这个博客从 2015 年开始写，早年多是技术笔记。以后想多记一些生活：</p>
 <ul class="intro-topics">
-<li><a href="/categories/旅行/"><span>🧭</span>走过的路</a></li>
-<li><a href="/categories/徒步/"><span>⛰️</span>爬过的山</a></li>
+<li><a href="/travel/"><span>🧭</span>走过的路</a></li>
+<li><a href="/hiking/"><span>⛰️</span>爬过的山</a></li>
 <li><a href="https://health.kochiya.top/"><span>💪</span>健身</a></li>
 </ul>
 <ul class="intro-topics">
